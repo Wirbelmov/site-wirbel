@@ -1,5 +1,5 @@
 {
-  "views": 521561,
+  "views": 521698,
   "contact": {
     "email": "lucasgabriel.1312ferreiraramos@gmail.com",
     "socials": [
@@ -68,7 +68,7 @@
       "dur": "9:30",
       "url": "https://www.youtube.com/watch?v=X0qwdedtP48",
       "thumb": "assets/thumbs/X0qwdedtP48.webp",
-      "views": 61606,
+      "views": 61607,
       "facts": [
         "Canal Filler",
         "62 mil views",
@@ -101,7 +101,7 @@
       "dur": "11:18",
       "url": "https://www.youtube.com/watch?v=T2SBPTUeHlg",
       "thumb": "assets/thumbs/T2SBPTUeHlg.webp",
-      "views": 84215,
+      "views": 84221,
       "facts": [
         "Canal Filler",
         "84 mil views",
@@ -134,7 +134,7 @@
       "dur": "14:50",
       "url": "https://www.youtube.com/watch?v=c1QODuMIIEc",
       "thumb": "assets/thumbs/c1QODuMIIEc.webp",
-      "views": 118835,
+      "views": 118840,
       "facts": [
         "Canal Filler",
         "119 mil views",
@@ -167,7 +167,7 @@
       "dur": "12:25",
       "url": "https://www.youtube.com/watch?v=BqtHixWTPLQ",
       "thumb": "assets/thumbs/BqtHixWTPLQ.webp",
-      "views": 59939,
+      "views": 59940,
       "facts": [
         "Canal Filler",
         "60 mil views",
@@ -233,7 +233,7 @@
       "dur": "13:17",
       "url": "https://www.youtube.com/watch?v=Pfrb0RYKXtE",
       "thumb": "assets/thumbs/Pfrb0RYKXtE.webp",
-      "views": 29608,
+      "views": 29693,
       "facts": [
         "Canal Filler",
         "30 mil views",
@@ -299,7 +299,7 @@
       "dur": "17:59",
       "url": "https://www.youtube.com/watch?v=hgTxZBowHmQ",
       "thumb": "assets/thumbs/hgTxZBowHmQ.webp",
-      "views": 12889,
+      "views": 12893,
       "facts": [
         "Gonçalo Malheiro",
         "13 mil views",
@@ -360,6 +360,6 @@
       "IlMIoTLWens"
     ],
     "note": "channels: todos os vídeos longos (mais de 3 min) do canal entram no contador; videos: trabalhos avulsos fora do portfólio",
-    "counted": 30
+    "counted": 31
   }
 }
